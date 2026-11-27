@@ -8,6 +8,7 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   background: #040816;
   color: #e8eefc;
+  padding-top: 100px;
 }
 
 a {
@@ -31,11 +32,18 @@ ul {
 
 /* ---------- Header ---------- */
 .header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
   gap: 12px;
+
   padding: 20px 8%;
   background: #040816;
   border-bottom: 2px solid #7cc8f5;
@@ -481,6 +489,143 @@ ul {
   background: #2563eb;
   border-color: #2563eb;
   color: #ffffff;
+}
+
+/* SPACE NEWS SECTION */
+
+.space-news {
+  padding: 90px 8%;
+  background: #080d1b;
+  color: white;
+}
+
+.news-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.news-heading h4 {
+  color: #6c9cff;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.news-heading h2 {
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+.news-heading h2 span {
+  color: #5798ff;
+}
+
+.news-heading p {
+  color: #aab4c8;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.news-card {
+  background: #111a2d;
+  border: 1px solid #25334c;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.news-card:hover {
+  transform: translateY(-7px);
+  border-color: #5798ff;
+}
+
+.news-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.news-content {
+  padding: 22px;
+}
+
+.news-content h5 {
+  color: #5798ff;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.news-content h3 {
+  font-size: 19px;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.news-content p {
+  color: #aab4c8;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.news-content small {
+  display: block;
+  color: #78869e;
+  margin-bottom: 18px;
+}
+
+.news-content a {
+  color: #65a5ff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.news-content a:hover {
+  color: white;
+}
+
+.news-loading {
+  color: #aab4c8;
+  text-align: center;
+  grid-column: 1 / -1;
+}
+
+.news-credit {
+  text-align: center;
+  margin-top: 35px;
+  color: #78869e;
+  font-size: 13px;
+}
+
+.news-credit a {
+  color: #65a5ff;
+  text-decoration: none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .news-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .space-news {
+    padding: 60px 5%;
+  }
+
+  .news-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .news-heading h2 {
+    font-size: 29px;
+  }
 }
 
 /* mobile */

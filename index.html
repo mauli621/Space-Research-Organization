@@ -26,8 +26,10 @@
         </p>
 
         <div class="buttons">
-          <a class="btn fill" href="#">Explore the Universe &nbsp;↗</a>
-          <a class="btn outline" href="#">Discover Missions</a>
+          <a class="btn fill" href="solar_system.html"
+            >Explore solar system &nbsp;↗</a
+          >
+          <a class="btn outline" href="isro_missions.html">Discover Missions</a>
         </div>
 
         <h2>Planets · Missions · Astronomy · Space Research</h2>
@@ -37,6 +39,29 @@
         <img src="Images/earth.png" alt="" />
       </div>
     </div>
+    <section class="space-news">
+      <div class="news-heading">
+        <h4>Live from the cosmos</h4>
+        <h2>Latest <span>Space News</span></h2>
+        <p>
+          Fresh headlines from space agencies and science outlets worldwide.
+        </p>
+      </div>
+
+      <div class="news-grid" id="news-container">
+        <p class="news-loading">Loading latest news…</p>
+      </div>
+
+      <p class="news-credit">
+        News provided by
+        <a
+          href="https://spaceflightnewsapi.net"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Spaceflight News API</a
+        >
+      </p>
+    </section>
 
     <section class="explore">
       <div class="explore-head">
@@ -64,7 +89,7 @@
             <h5>02 / Space Exploration</h5>
             <h3>Launches &amp; Missions</h3>
             <p>Discover spacecraft and remarkable missions.</p>
-            <a href="launch_tracker.html">View missions ↗</a>
+            <a href="nasa.html">View missions ↗</a>
           </div>
         </div>
 
@@ -101,7 +126,7 @@
 
       <div class="mission-list">
         <!-- Mission 1 -->
-        <a class="mission" href="isro.html">
+        <a class="mission" href="isro_missions.html ">
           <div class="mission-icon">IN</div>
           <div class="mission-info">
             <h5>ISRO · Lunar Exploration</h5>
@@ -137,5 +162,6 @@
 
     <div id="footer"></div>
     <script src="js/components.js"></script>
+    <script src="js/news.js"></script>
   </body>
 </html>

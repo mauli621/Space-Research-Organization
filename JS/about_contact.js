@@ -14,10 +14,7 @@ form.addEventListener("submit", function (event) {
     return;
   }
 
-  message.textContent =
-    "Thank you, " +
-    name +
-    "! Your form is valid, but the message has not been sent.";
+  message.textContent = "Thank you, " + name;
 
   form.reset();
 });
